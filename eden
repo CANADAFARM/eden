@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Eden Foods Company | Farm Jobs in Canada</title>
+  <link rel="icon" href="logo.png" type="image/png">
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #f5f5f5;
+    }
+    header {
+      background-color: #004d40;
+      color: white;
+      padding: 1rem;
+      text-align: center;
+    }
+    header img {
+      max-height: 70px;
+    }
+    .hero {
+      background: url('https://images.unsplash.com/photo-1560493676-04071c5f467b') center/cover no-repeat;
+      height: 300px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      font-size: 2rem;
+      font-weight: bold;
+    }
+    .section {
+      padding: 2rem;
+      background-color: white;
+      margin: 1rem;
+      border-radius: 8px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    .section img {
+      max-width: 100%;
+      border-radius: 6px;
+    }
+    footer {
+      background-color: #004d40;
+      color: white;
+      text-align: center;
+      padding: 1rem;
+      margin-top: 2rem;
+    }
+    a.btn {
+      display: inline-block;
+      background-color: #00796b;
+      color: white;
+      padding: 10px 20px;
+      margin-top: 1rem;
+      border-radius: 4px;
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <img src="logo.png" alt="Eden Foods Logo">
+    <h1>Eden Foods Company</h1>
+    <p>Canada’s Trusted Agriculture Employer - Toronto Based</p>
+  </header>
+
+  <div class="hero">
+    NOW HIRING FARM WORKERS WORLDWIDE 🌍
+  </div>
+
+  <div class="section">
+    <h2>Welcome to Eden Foods</h2>
+    <p>We’re a farm-based company in Toronto, Canada. We supply fresh produce and agricultural goods — and we're growing fast. To meet demand, we hire workers through the Temporary Foreign Worker Program (TFWP) and SAWP from eligible countries.</p>
+    <a class="btn" href="https://wa.me/17163300854">Apply on WhatsApp (Manager: Michael Chan)</a>
+  </div>
+
+  <div class="section">
+    <h2>Current Openings</h2>
+    <ul>
+      <li>Fruit & Vegetable Pickers</li>
+      <li>Farm Equipment Operators</li>
+      <li>Greenhouse Workers</li>
+      <li>Packaging Staff</li>
+      <li>Maintenance Helpers</li>
+    </ul>
+    <p>Most roles require no special skills. Free training is provided on-site.</p>
+  </div>
+
+  <div class="section">
+    <h2>Why Work With Us?</h2>
+    <ul>
+      <li>Legal Visa Support (TFWP / SAWP)</li>
+      <li>High Wages & Overtime</li>
+      <li>Safe, Friendly Work Environment</li>
+      <li>Free Accommodation & Transport</li>
+    </ul>
+    <img src="https://images.unsplash.com/photo-1603415526960-f7e0328c9dcd" alt="Farm Work">
+  </div>
+
+  <footer>
+    Eden Foods Company, Toronto Canada <br />
+    Contact Manager: Michael Chan — +1 (716) 330-0854<br />
+    <a style="color:white; text-decoration:underline;" href="https://wa.me/17163300854">WhatsApp Michael</a>
+  </footer>
+</body>
+</html>
